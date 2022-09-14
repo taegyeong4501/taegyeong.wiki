@@ -6,3 +6,7 @@
 ![피벗테이블](https://user-images.githubusercontent.com/112950457/190044680-e5d735b0-9d13-42c6-ab43-0730b78313ce.PNG)
 4.join(결합)
 ![join](https://user-images.githubusercontent.com/112950457/190045006-9ca9b04b-d7ff-4e66-96d7-f9354932d952.PNG)
+5.내보내기
+![내보내기](https://user-images.githubusercontent.com/112950457/190046381-eb374c4a-22bf-4117-8d01-6dfbf5d7156d.PNG)
+6.최종 결과
+![image](https://user-images.githubusercontent.com/112950457/190046761-31aab401-1934-4d0e-bca9-8e746d783f83.png)
