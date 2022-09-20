@@ -1,5 +1,5 @@
 1.패키지 다운로드
-![패키지 다운로드](https://user-images.githubusercontent.com/112950457/191277636-f52d776e-9741-4b5a-85f8-6f0c89202ffe.PNG)
+![패키지 다운로드](https://user-images.githubusercontent.com/112950457/191278541-0021fd1f-90ff-43a6-85fa-74813572b413.PNG)
 
 2.st_read
 ![st_read](https://user-images.githubusercontent.com/112950457/191277777-eb5f8fba-200f-4073-8a23-c879961c27f1.PNG)
